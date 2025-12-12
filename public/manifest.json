@@ -1,0 +1,31 @@
+{
+  "name": "StemFlow",
+  "short_name": "StemFlow",
+  "description": "The Tinder for Music Production - Create viral mashups by swiping",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["music", "entertainment", "creativity"],
+  "screenshots": [
+    {
+      "src": "/screenshots/mixer.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ]
+}
